@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数独挑战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 开始界面 -->
+    <div id="start-screen" class="screen">
+        <h1>数独挑战</h1>
+        <p>考验你智慧的时刻到了！</p>
+        <button id="start-btn">开始游戏</button>
+    </div>
+
+    <!-- 游戏主界面 (默认隐藏) -->
+    <div id="game-container" class="hidden">
+        <!-- 加载提示 -->
+        <div id="loading" class="hidden">正在生成题目，请稍候...</div>
+
+        <div class="timer-container">
+            用时：<span id="timer">00:00</span>
+        </div>
+
+        <!-- 棋盘 -->
+        <div class="sudoku-board">
+            <!-- 确保这里有整整 81 个格子！ -->
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+            <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+
+        <!-- 数字键盘 -->
+        <div class="number-pad">
+            <button data-num="1">1</button>
+            <button data-num="2">2</button>
+            <button data-num="3">3</button>
+            <button data-num="4">4</button>
+            <button data-num="5">5</button>
+            <button data-num="6">6</button>
+            <button data-num="7">7</button>
+            <button data-num="8">8</button>
+            <button data-num="9">9</button>
+            <button id="erase-btn">⌫</button>
+        </div>
+
+        <!-- 功能按钮区 -->
+        <div class="controls">
+            <button id="exit-btn">退出</button>
+            <button id="restart-btn">重开</button>
+            <button id="undo-btn">撤回</button>
+            <button id="hint-btn">提示</button>
+        </div>
+
+    </div>
+
+    </div>
+
+    <!-- 通关弹窗 -->
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>🎉 恭喜通关！</h2>
+            <p>你的数独水平真棒！</p>
+            <div class="modal-buttons">
+                <button id="play-again-btn">再玩一次</button>
+                <button id="back-home-btn">返回主页</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
